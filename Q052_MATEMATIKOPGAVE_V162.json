@@ -1,0 +1,217 @@
+{
+  "schema_id": "bubbleverse.result_ingestion_handoff",
+  "schema_version": "3.1.0",
+  "prompt_id": "bubbleverse.result_ingestion_routing",
+  "prompt_version": "2.4.0",
+  "handoff_id": "BV-Q052-V162-TO-V163-H790-BLOCK-R1",
+  "created_at_utc": "2026-12-03T07:09:38+00:00",
+  "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+  "current_q": "Q052",
+  "target_q": "Q052",
+  "exact_question": "Under the pinned hillipop-ede_n3 source/configuration, the same fixed admitted common background and matched validated z=810 start state used by Q051, does the actual native CLASS/P6 low-z implementation produce q=xHeII=10^-6 versus q=0 electron-fraction and Thomson-optical-depth histories that are reproducible, trajectory-consistent with the literal source-real dynamics, and contained within Q051's uniform analytic bounds; and what are the realized sup|Delta x_e| and sup|Delta tau_T| with a validated numerical error certificate?",
+  "evidence_cutoff": "Q052 through V162, V105 anchor and frozen V152 pair.",
+  "case_lifecycle": "ACTIVE",
+  "disposition": "CONTINUE",
+  "epistemic_status": "INCONCLUSIVE",
+  "ingestion_state": "ACCEPTED_SCOPED",
+  "new_result_ids": [
+    "Q052-V162-C1-INTAKE",
+    "Q052-V162-C2-NEXT-NATIVE"
+  ],
+  "source_state_version": "V162",
+  "target_state_version": "V163",
+  "selected_next_engine_id": "BUBBLEVERSE.MATHEMATICS 2.4.0",
+  "engine_registry_ref": {
+    "path": "Bubbleverse_Matematikmotor_2.4.0 (8).md",
+    "size_bytes": 88593,
+    "sha256": "d7ca683f5c87514655eb46c67a720b0029fcd078ef05ee4a389b1bfc5dfa704b"
+  },
+  "execution_profile_ref": "Python 3.12 / mpmath 1.3.0 with directed arithmetic.",
+  "journal_ref": {
+    "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V162.md",
+    "size_bytes": 9959053,
+    "sha256": "244a3beee218a97ddefa538b024a4aa0518b2b7713a84f7b17874756f4efeb63"
+  },
+  "source_register_ref": "Q052_EVIDENS_V162.json#source_refs",
+  "claim_evidence_map_ref": "Q052_EVIDENS_V162.json#claim_evidence_map",
+  "result_provenance_ref": "Q052_EVIDENS_V162.json",
+  "anomaly_tension_registry_ref": "Q052_EVIDENS_V162.json#anomaly_tension_registry",
+  "completed_task_ledger_ref": "Q052_EVIDENS_V162.json#completed_task_ledger",
+  "route_history_ref": "Q052_KORT_RESULTAT_V162.md",
+  "integrity_manifest_ref": "Q052_OUTPUT_MANIFEST_V162.json",
+  "closure_snapshot_ref": null,
+  "what_changed": [
+    "V161 accepted once after a byte-identical replay and all three joins verified.",
+    "13 pieces and 74 records inventoried for [790,798]."
+  ],
+  "frozen_configuration_refs": [
+    "5a131c91d657dd9a7c6364cc45b038710f8d0d97",
+    "2514e250d20c456530be63e790a079176293a87a82c927b1e748d1eec405da9b",
+    "GitHub run 45109440243",
+    "Q052_BLOKCERTIFIKAT_V161.json"
+  ],
+  "open_material_uncertainties": [
+    "Certify signed H error on the closed interval [790,798] for the same Bstar.",
+    "Separate conformal-time lookup and splice",
+    "Electron trajectory error",
+    "Thomson optical-depth error and realized suprema"
+  ],
+  "missing_information": [
+    "Signed uniform native H error certificate for closed [790,798]."
+  ],
+  "next_task": {
+    "task_id": "LOCAL-Q052-V163-H790-NATIVE-REFERENCE-BLOCK",
+    "objective": "Certify a uniform signed H_native(RN64(z))-H_Bstar(z) enclosure on the closed interval [790,798].",
+    "domain_z": [
+      "790",
+      "798"
+    ],
+    "core_rows": [
+      31706,
+      31707,
+      31708,
+      31709,
+      31710,
+      31711,
+      31712,
+      31713,
+      31714,
+      31715,
+      31716,
+      31717,
+      31718,
+      31719
+    ],
+    "halo_rows": [
+      31705,
+      31720
+    ],
+    "inputs": [
+      "Q052_EVIDENS_V162.json",
+      "Q052_INGESTION_OG_SAMLET_JOURNAL_V162.md",
+      "Q052_BLOKCERTIFIKAT_V161.json",
+      "Q052_REPRODUKTION_V161.zip",
+      "Bubbleverse_Matematikmotor_2.4.0 (8).md"
+    ],
+    "procedure": [
+      "Verify all hashes, archive coefficients and common reference identity.",
+      "Continue the same positive Friedmann branch from the pinned V105 anchor at z=800 through z=790. Verify branch guards on the entire continuation. Use compatible transport bounds or validated IVP enclosure.",
+      "Enclose all 13 cubic pieces, including coordinate and binary64 arithmetic errors. Check alternate interval arithmetic. Report signed absolute and relative bounds, widths and the merged bound, without assuming the 83 ppm ceiling applies on the new block.",
+      "Check the shared point z=798 against both adjacent bins. Replay all 74 witnesses against archived H bits and error boxes."
+    ],
+    "fixed": [
+      "Same admitted Bstar, source, start state, parameters, and measured pair.",
+      "Same MPFR/binary64 convention, H in Mpc^-1, native minus reference."
+    ],
+    "result_file": "Q052_BLOKCERTIFIKAT_V163.json"
+  },
+  "success_condition": "Closed signed enclosure for both error metrics with width, alternate arithmetic, compatible join and all replayed witnesses.",
+  "failure_or_falsification_condition": "Document the first incompatible check or missing premise with precise source, coordinates and hash.",
+  "stop_condition": "One certified block or first precisely demonstrated unresolved prerequisite.",
+  "completion_gate_satisfied": false,
+  "completion_gate_reason": "Realized suprema and native trajectory errors remain open.",
+  "handoff_completeness": "COMPLETE_SCOPED_FALLBACK_MANUAL_CONTRACT_CHECK",
+  "writeback_status": "USER_UPLOAD_PENDING",
+  "delivery_status": "LOCAL_FILES_VERIFIED",
+  "operator_gate": null,
+  "output_file_refs": [
+    {
+      "path": "Q052_KORT_RESULTAT_V162.md",
+      "size_bytes": 4502,
+      "sha256": "0ace6deb85693cb7a369c913ae6065fa91097fc84b2b59e757ba7cc3da1c728a"
+    },
+    {
+      "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V162.md",
+      "size_bytes": 9959053,
+      "sha256": "244a3beee218a97ddefa538b024a4aa0518b2b7713a84f7b17874756f4efeb63"
+    },
+    {
+      "path": "Q052_EVIDENS_V162.json",
+      "size_bytes": 27253,
+      "sha256": "f2cbc35395c2ad79c64eb6c9c94404a050a75c487b83411bc8f87dffab138dce"
+    },
+    {
+      "path": "q052_audit_v162.py",
+      "size_bytes": 11753,
+      "sha256": "f18cbd989918dc4744a0bd829610bddc87fa6c478a73bbef551e52504f3e4fcf"
+    }
+  ],
+  "output_manifest_ref": "Q052_OUTPUT_MANIFEST_V162.json",
+  "repository_memory": {
+    "repository_url": "https://github.com/Morfindien/Bubbleverse",
+    "repository_segment_id": "Morfindien/Bubbleverse",
+    "base_commit_sha": "2616605f98b08bd985e32d734f1d30eaf1728cf1",
+    "source_freshness": "VERIFIED_LISTED_BLOBS",
+    "journal_path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V162.md",
+    "current_state_path": null,
+    "index_refs": [],
+    "cross_reference_refs": [
+      "Q052_BLOKCERTIFIKAT_V161.json",
+      "Q052_RESULTATINDTAG_OPGAVE_V161.json",
+      "Q052_EVIDENS_V162.json",
+      "Q052_KORT_RESULTAT_V162.md"
+    ],
+    "memory_update_ref": "Q052_OUTPUT_MANIFEST_V162.json",
+    "target_paths_status": "NEW_VERSIONED_FILES_PROPOSED_AT_ROOT",
+    "sync_status": "USER_UPLOAD_PENDING",
+    "commit_sha": null,
+    "pull_request_url": null,
+    "upload_instructions_ref": "Q052_KORT_RESULTAT_V162.md"
+  },
+  "question_activity_points": {
+    "policy_id": "bubbleverse.question_activity_some_milestones",
+    "policy_version": "2.0.0",
+    "ledger_id": "Q052",
+    "ledger_ref": "Q052_EVIDENS_V162.json#question_activity_points",
+    "ledger_version": "V162",
+    "parent_ledger_version": "V161",
+    "previous_event_id": "Q052-ACTIVITY-V161-H798",
+    "activity_event_id": "Q052-ACTIVITY-V162-H798-INTAKE",
+    "parent_total_pts": 17936,
+    "estimated_run_points": 49,
+    "assessed_run_points": 49,
+    "assessment_breakdown": {
+      "analysis": 13,
+      "calculation": 10,
+      "research": 8,
+      "validation": 18
+    },
+    "assessment_basis": "One verified wider route; exact rational combination; source and archive provenance; full replay and join checks.",
+    "assessment_confidence": "HEURISTIC",
+    "total_pts": 17985,
+    "next_threshold_pts": 18000,
+    "points_to_next_threshold": 15,
+    "crossed_this_run": [],
+    "newly_applied_event_ids": [
+      "Q052-ACTIVITY-V162-H798-INTAKE"
+    ]
+  },
+  "some_milestones": {
+    "interval_pts": 1000,
+    "highest_threshold_reached_pts": 17000,
+    "next_threshold_pts": 18000,
+    "points_to_next_threshold": 15,
+    "crossed_this_run": [],
+    "ready_package_ids": [],
+    "pending_milestones": [],
+    "package_creation_status": "NO_NEW_TRIGGER",
+    "scientific_route_changed_by_points": false
+  },
+  "publication_learning": {
+    "module_id": "bubbleverse.some_journal_learning",
+    "module_version": "1.1",
+    "scientific_milestone_ids": [],
+    "point_milestone_ids": [],
+    "package_creation_status": "NO_NEW_TRIGGER",
+    "inherited_package_id": "Q052-V161-H798-PUBLIC-R1",
+    "inherited_package": {
+      "path": "Q052_SOME_V161.zip",
+      "size_bytes": 5853,
+      "sha256": "65e0b5ff7647cfbd35068f4a07da5a127063e7172d5eebfd318e7ddd5a3ef655"
+    },
+    "inherited_learning_sha256": "e58f361edce11017adbe7ee1525f21694da9dd018d45a6f15e8e29c062ec95aa",
+    "journal_save_status": "INTEGRATED",
+    "inherited_stage": "PREPARED",
+    "external_publication_state": "UNVERIFIED"
+  }
+}
