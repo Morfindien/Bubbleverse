@@ -1,0 +1,463 @@
+{
+  "schema": "Q052_EVIDENCE_V170",
+  "schema_version": "3.1.0",
+  "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+  "current_q": "Q052",
+  "target_q": "Q052",
+  "exact_question": "Under the pinned hillipop-ede_n3 source/configuration, the same fixed admitted common background and matched validated z=810 start state used by Q051, does the actual native CLASS/P6 low-z implementation produce q=xHeII=10^-6 versus q=0 electron-fraction and Thomson-optical-depth histories that are reproducible, trajectory-consistent with the literal source-real dynamics, and contained within Q051's uniform analytic bounds; and what are the realized sup|Delta x_e| and sup|Delta tau_T| with a validated numerical error certificate?",
+  "version": "V170",
+  "created_at_utc": "2026-12-04T04:34:23+00:00",
+  "origin_handoff": {
+    "path": "Q052_RESULTATINDTAG_OPGAVE_V169.json",
+    "size_bytes": 12940,
+    "sha256": "3a3f5ac27ca21b84436da8534ff85dbeef6cffb2fbad050acdabd2dc05df102e",
+    "fingerprint_sha256": "bd42e3c601ca109dfb609059f409c7905a2adcc418ef6021299e36748f266370",
+    "origin_task_id": "LOCAL-Q052-V169-FROZEN-OPACITY-SPACING-TRANSFER42",
+    "handoff_id": "Q052-V169-OPACITY42-TO-INGESTION"
+  },
+  "intake": {
+    "task_id": "LOCAL-Q052-V170-INGEST-OPACITY42",
+    "ingestion_key": "Q052-V170-INGEST-c32dcbc431b25d5714ee18a44eae1aba2ea4c35e4bbb1973138f5998aad06c78",
+    "applied_count": 1,
+    "delivery": "PREPARED",
+    "completion_gate": {
+      "closed": false,
+      "status": "NOT_SATISFIED",
+      "reason": "Source-real opacity profile contribution, full-domain trajectory consistency and both realized suprema with validated errors are unresolved. The Q051 comparison is not yet a full certified test."
+    }
+  },
+  "direct_result": {
+    "classification": [
+      "VALIDATION_RESULT",
+      "REPRODUCTION_RESULT"
+    ],
+    "result_status": "REPRODUCED",
+    "technical_status": "PASS_CONDITIONAL_SCOPED",
+    "scientific_status": "INCONCLUSIVE",
+    "scope": "Shared time-measure error only; two fixed normalized archived native opacity profiles on 42 intervals; prefixes start at z=810. Across cells use conservative interval addition.",
+    "full_block": {
+      "L": {
+        "exact": [
+          "-16093538620402258172034521627470282560242985609464156786378490017998359216499312299315254314092820213460363311626705895645806553/55217423873901843024391698547790631100505895829282044477699379880311672250389267791387023744654866078041563199997309466540583354892288",
+          "2004672497391238926901391364655447203763044482312736106218818397128641773235339183852930297073152331376132681271747240290609183/3451088992118865189024481159236914443781618489330127779856211242519479515649329236961688984040929129877597699999831841658786459680768"
+        ],
+        "outward": [
+          "-0.0000002914576141247467",
+          "0.0000005808811369307606"
+        ]
+      },
+      "R": {
+        "exact": [
+          "-8044784800239137310945758574747676164917453830889264588064855909112783721024894784231992938924164690221015753238592355520316947/27608711936950921512195849273895315550252947914641022238849689940155836125194633895693511872327433039020781599998654733270291677446144",
+          "24050115593414064428793145768003238928003610003689802555002548929879627170378044491870220445170666763037626339659186174946247337/41413067905426382268293773910842973325379421871961533358274534910233754187791950843540267808491149558531172399997982099905437516169216"
+        ],
+        "outward": [
+          "-0.0000002913857342787574",
+          "0.0000005807373568250606"
+        ]
+      },
+      "L_minus_R": {
+        "exact": [
+          "-3969019923983550143004477974930230408077947685627610248778199772791774449522730851268436244490833018331805149521184605172659/55217423873901843024391698547790631100505895829282044477699379880311672250389267791387023744654866078041563199997309466540583354892288",
+          "5954375280802694023550607862127517152923784063030719623271835664074108446025714364943119707161213475965835601780708541062859/41413067905426382268293773910842973325379421871961533358274534910233754187791950843540267808491149558531172399997982099905437516169216"
+        ],
+        "outward": [
+          "-0.0000000000718798459894",
+          "0.0000000001437801057000"
+        ]
+      }
+    },
+    "max_absolute": {
+      "cell": {
+        "L": {
+          "i": 4819,
+          "exact": "1256841732230588012922884008952477396983318249946389436403182279072348381953565121799514661345295518160672063315/40347654345107946713373737062547060536401653012956617387979052445947619094013143666088208645002153616185987062074179584",
+          "upper": "0.0000000311503048350809"
+        },
+        "R": {
+          "i": 4819,
+          "exact": "628263632046611273364372056207259137736075574263150594910103050902039323631599867574388502327750233187760223433/20173827172553973356686868531273530268200826506478308693989526222973809547006571833044104322501076808092993531037089792",
+          "upper": "0.0000000311425108717770"
+        },
+        "L_minus_R": {
+          "i": 4819,
+          "exact": "314468137365466194139896537959121511167101420088246582976177268269734690365386650737656689795051785151616449/40347654345107946713373737062547060536401653012956617387979052445947619094013143666088208645002153616185987062074179584",
+          "upper": "0.0000000000077939633040"
+        }
+      },
+      "prefix": {
+        "L": {
+          "i": 4819,
+          "exact": "2004672497391238926901391364655447203763044482312736106218818397128641773235339183852930297073152331376132681271747240290609183/3451088992118865189024481159236914443781618489330127779856211242519479515649329236961688984040929129877597699999831841658786459680768",
+          "upper": "0.0000005808811369307606"
+        },
+        "R": {
+          "i": 4819,
+          "exact": "24050115593414064428793145768003238928003610003689802555002548929879627170378044491870220445170666763037626339659186174946247337/41413067905426382268293773910842973325379421871961533358274534910233754187791950843540267808491149558531172399997982099905437516169216",
+          "upper": "0.0000005807373568250606"
+        },
+        "L_minus_R": {
+          "i": 4819,
+          "exact": "5954375280802694023550607862127517152923784063030719623271835664074108446025714364943119707161213475965835601780708541062859/41413067905426382268293773910842973325379421871961533358274534910233754187791950843540267808491149558531172399997982099905437516169216",
+          "upper": "0.0000000001437801057000"
+        }
+      }
+    },
+    "unit": "dimensionless optical depth",
+    "rows": 42,
+    "native_integration_runs": 0,
+    "comparison": "Numerical enclosure of the shared measure term includes zero for every cell and prefix. It gives no realized error, no verified sign and no full tau or x_e bound."
+  },
+  "source_refs": [
+    {
+      "id": "V169-CERT",
+      "type": "BUBBLEVERSE_INTERNAL_RESULT",
+      "path": "Q052_OPACITETSCERTIFIKAT_V169.json",
+      "size_bytes": 226610,
+      "sha256": "c32dcbc431b25d5714ee18a44eae1aba2ea4c35e4bbb1973138f5998aad06c78",
+      "github_blob_sha": "67ad79df547136707adfa4fec9fa8c5d58688f47"
+    },
+    {
+      "id": "V169-REPLAY",
+      "type": "BUBBLEVERSE_INTERNAL_REPRODUCTION",
+      "path": "Q052_REPRODUKTION_V169.zip",
+      "size_bytes": 108935,
+      "sha256": "d06a264dab24b8735ad9f66686973d73a2bbc5c07e501b7cb2472d2693213412",
+      "durable_library_file_id": "libfile_87ef6ee51a9081918aad9d5eb5b17048",
+      "github_toplevel_file_status_at_base": "NOT_RETURNED_404"
+    },
+    {
+      "id": "V168-NATIVE-INVENTORY",
+      "type": "BUBBLEVERSE_INTERNAL_EVIDENCE",
+      "path": "Q052_EVIDENS_V168.json",
+      "size_bytes": 35925,
+      "sha256": "2b2550b4794836242bd5ebb2b35998d02b68f54c6afcf0877c9109387edd22af",
+      "member_of": "Q052_REPRODUKTION_V169.zip",
+      "pinned_repository_commit": "dae4b1c90f5c2d8fb20ab3850501595230e75d1e",
+      "github_blob_sha": "7ed167d7d9a7cd9efbe03aa04aa7a52bb2ee6618"
+    },
+    {
+      "id": "V167-TIME-BOXES",
+      "type": "BUBBLEVERSE_INTERNAL_CONDITIONAL_MATHEMATICAL_RESULT",
+      "path": "Q052_TIDSCERTIFIKAT_V167.json",
+      "size_bytes": 246155,
+      "sha256": "038d1d544ff883ab0a99feb14a8494902a56e7afd00ce4b722e457e55260b234",
+      "member_of": "Q052_REPRODUKTION_V169.zip"
+    },
+    {
+      "id": "V149-RAW",
+      "type": "BUBBLEVERSE_INTERNAL_NATIVE_RUN_ARCHIVE",
+      "url": "https://github.com/Morfindien/Bubbleverse/actions/runs/45109440243",
+      "run_id": 45109440243,
+      "attempt": 1,
+      "workflow_head_sha": "4e6c13ed874d9ffc2418faed018fce6796f94e31",
+      "native_library_sha256": "8b90e21505337cb6696c4f6460616c7c92482f6c8eba7f3450d7da5cb040fae3",
+      "artifact_archive_files": [
+        {
+          "name": "q052-v149-raw-01-45109440243-1",
+          "id": 14789270369,
+          "size_in_bytes": 17974816,
+          "digest": "sha256:1c63a61681e832011e515e1ac844a4103fb73caf44c5bdbbc2e3d07c7569531d"
+        },
+        {
+          "name": "q052-v149-raw-00-45109440243-1",
+          "id": 14789150920,
+          "size_in_bytes": 18005502,
+          "digest": "sha256:f61ccb03ec8dd6c2b3c4f32dd869daf6aafe9a752b35df13e91b36c67ecb0326"
+        },
+        {
+          "name": "q052-v149-receipts-45109440243-1",
+          "id": 14788328669,
+          "size_in_bytes": 25395,
+          "digest": "sha256:8e6eb905749c4ec6c7753b533635a53c640dd0477b09a24b3ca45bae3766949e"
+        },
+        {
+          "name": "q052-v149-raw-02-45109440243-1",
+          "id": 14788293923,
+          "size_in_bytes": 15799465,
+          "digest": "sha256:7c20d89cbca1304d02eb428c0f5bc891533594b9d23ab1b2aa6d09be3a0809ee"
+        }
+      ],
+      "runner_manifest": {
+        "path": "measured-manifest.json",
+        "size_bytes": 5883,
+        "sha256": "ed585b7f4918e8363805b5c276b69dba118275ce51c3b1047dc1cec849735124"
+      },
+      "assembled_tar_gz_sha256": "9ed388128128d1b3546af1d611e28f36f91dfb9e4f267be3581e38379178536e",
+      "verified_raw_files": [
+        {
+          "path": "measured/L/background_table_hex.jsonl",
+          "size": 64942263,
+          "sha256": "a309f37e92da30547d8ad207ab8f14bf9fae7c88fbf1d7a472a5d65abdd92dfa"
+        },
+        {
+          "path": "measured/L/fullstate_trace.jsonl",
+          "size": 14274129,
+          "sha256": "f19fcdf8fb9b71cd985ef201a7d4abb08973ab4a8a6a74e7cd696744dc6ae929"
+        },
+        {
+          "path": "measured/R/background_table_hex.jsonl",
+          "size": 64942263,
+          "sha256": "43e08b2483f15a5225510d9a75a6d5930255ae07047e8fdff5c91d155631bd3f"
+        },
+        {
+          "path": "measured/R/fullstate_trace.jsonl",
+          "size": 13942470,
+          "sha256": "8aac07a78b83586271e0003205390a02fc30cef19e0254cad966adfb09efbc8d"
+        }
+      ]
+    },
+    {
+      "id": "PROJECT-BASE-V170",
+      "type": "OFFICIAL_PROJECT_REPOSITORY_METADATA",
+      "url": "https://github.com/Morfindien/Bubbleverse/tree/c6c7f5b408f457908d226c9f64b28a18b40b84bc",
+      "git_commit": "c6c7f5b408f457908d226c9f64b28a18b40b84bc",
+      "blob_shas": {
+        "Q052_MATEMATIK_OG_SAMLET_JOURNAL_V169.md": "33a0ba49cf459113ac182940680aa3ef321e5aa0",
+        "Q052_RESULTATINDTAG_OPGAVE_V169.json": "3efff626ad265b728ff8e2f0731e75f99eedee95",
+        "Q052_OPACITETSCERTIFIKAT_V169.json": "67ad79df547136707adfa4fec9fa8c5d58688f47",
+        "Q052_KORT_RESULTAT_V169.md": "95e3a5033b69015f8f8b0ddfc0763d2c8eb203ab"
+      }
+    },
+    {
+      "id": "Q052-PINNED-SOURCE",
+      "type": "PINNED_IMPLEMENTATION_PROVENANCE",
+      "source_branch_or_configuration": "hillipop-ede_n3",
+      "commit": "5a131c91d657dd9a7c6364cc45b038710f8d0d97",
+      "capture_sha256": "2514e250d20c456530be63e790a079176293a87a82c927b1e748d1eec405da9b",
+      "status": "Inherited and cross-matched from input archives; not freshly executed."
+    }
+  ],
+  "claim_evidence_map": [
+    {
+      "claim_id": "Q052-V169-C1-OPACITY42-ARM-MEASURE",
+      "status": "TECHNICALLY_VALIDATED_SCOPED",
+      "evidence": [
+        "V169-CERT",
+        "V169-REPLAY",
+        "V168-NATIVE-INVENTORY",
+        "V167-TIME-BOXES"
+      ]
+    },
+    {
+      "claim_id": "Q052-V169-C2-OPACITY42-PAIRED-MEASURE",
+      "status": "TECHNICALLY_VALIDATED_SCOPED",
+      "evidence": [
+        "V169-CERT",
+        "V169-REPLAY",
+        "V168-NATIVE-INVENTORY",
+        "V167-TIME-BOXES"
+      ]
+    }
+  ],
+  "replay_provenance": {
+    "command": "env -u PYTHONOPTIMIZE python3 -I verify_delivery.py",
+    "archive": {
+      "path": "Q052_REPRODUKTION_V169.zip",
+      "size_bytes": 108935,
+      "sha256": "d06a264dab24b8735ad9f66686973d73a2bbc5c07e501b7cb2472d2693213412"
+    },
+    "manifest_members": [
+      {
+        "path": "Q052_OPACITETSCERTIFIKAT_V169.json",
+        "size_bytes": 226610,
+        "sha256": "c32dcbc431b25d5714ee18a44eae1aba2ea4c35e4bbb1973138f5998aad06c78"
+      },
+      {
+        "path": "Q052_EVIDENS_V168.json",
+        "size_bytes": 35925,
+        "sha256": "2b2550b4794836242bd5ebb2b35998d02b68f54c6afcf0877c9109387edd22af"
+      },
+      {
+        "path": "Q052_TIDSCERTIFIKAT_V167.json",
+        "size_bytes": 246155,
+        "sha256": "038d1d544ff883ab0a99feb14a8494902a56e7afd00ce4b722e457e55260b234"
+      },
+      {
+        "path": "verify.py",
+        "size_bytes": 5189,
+        "sha256": "85dd8f4a26eb7683fce3702ed16bc899298997ad5b63b833f7659879bbd59495"
+      },
+      {
+        "path": "verify_delivery.py",
+        "size_bytes": 1729,
+        "sha256": "f0f04a8041d27ddf92cc5f2079e011871103145e2d756646fbec94fa5f8608d8"
+      },
+      {
+        "path": "PROOF.md",
+        "size_bytes": 2686,
+        "sha256": "f38571674b302efe949ce047241cc25d3b939ece82305b925b2d0a93529906aa"
+      }
+    ],
+    "python": "3.12.16",
+    "environment": "Linux",
+    "exit_code": 0,
+    "assertions_enabled": true,
+    "stdout": [
+      "PASS: identical certificate, exact means, positivity, coupled signed bounds and all 42 prefixes.",
+      "PASS: independent center-radius products, direct prefix sums, signed boxes and maxima."
+    ],
+    "checks": [
+      "Archive SHA-256, CRC and exact allowlist",
+      "Contract canonical fingerprint",
+      "Parent V168 prefix in V169 byte-matched",
+      "Archived versus attached V169 certificate byte-matched",
+      "Regeneration byte-identical",
+      "84 exact cubic means with Simpson/positivity and 82 full-cell formula checks",
+      "Six maxima and all 42 three-channel prefixes",
+      "V169 learning hash matches 137 whitespace-delimited words plus final LF",
+      "Origin activity event present exactly once"
+    ],
+    "limitations": "V149 raw files listed with provenance in V168 and not rematerialized here. No new native output. Native runner fields are inherited from V168 where available; new native execution fields are not applicable."
+  },
+  "anomaly_tension_registry": [
+    {
+      "id": "Q052-V164-ERRATUM-V163-83PPM-DOMAIN",
+      "type": "REPORT_TEXT_DOMAIN_ERROR",
+      "resolution": "83 ppm applies to 798–810. 790–810 is bounded by 239 ppm.",
+      "original_preserved": true,
+      "previous_correction": "BV-WEEKLY-Q052-20261203-W49-R2"
+    },
+    {
+      "id": "Q052-V164-OPEN-ELECTRON-THOMSON",
+      "type": "SCIENTIFIC_UNRESOLVED",
+      "status": "ACTIVE",
+      "detail": "Conformal time and certified native trajectory error propagation remain open. No new native runs, measurements or realized suprema."
+    },
+    {
+      "id": "Q052-V166-ETA-SOURCE-REAL-OPEN",
+      "type": "SCIENTIFIC_UNRESOLVED",
+      "status": "ACTIVE",
+      "scope": "Difference between native and fixed source-real relative conformal time, pending interval quadrature at archived optical-spline knots."
+    },
+    {
+      "id": "Q052-V168-OPEN-OPACITY-PROFILE",
+      "type": "SCIENTIFIC_UNRESOLVED",
+      "scope": "Timing enclosures alone do not quantify error in opacity amplitudes or normalized profiles. A full Thomson-error claim requires both measure and profile contributions."
+    }
+  ],
+  "point_event": {
+    "ledger_id": "Q052",
+    "ledger_version": "V170",
+    "parent_ledger_version": "V169",
+    "run_id": "LOCAL-Q052-V170-INGEST-OPACITY42",
+    "activity_event_id": "Q052-ACTIVITY-V170-OPACITY42-INTAKE",
+    "previous_event_id": "Q052-ACTIVITY-V169-OPACITY42",
+    "parent_total_pts": 18394,
+    "assessed_run_points": 39,
+    "assessment_breakdown": {
+      "analysis": 12,
+      "calculation": 3,
+      "research": 9,
+      "validation": 15
+    },
+    "assessment_confidence": "HEURISTIC",
+    "assessment_basis": "12 analysis: scope, source-real paired dependency and route; 3 calculation: exact arithmetic audit execution; 9 source work: recover exact package and match project blobs; 15 validation: archived replay, sign, six maxima, 42 prefixes, frozen scope, case and ledger reconciliation. No native run; inherited science and publication not counted.",
+    "total_pts": 18433,
+    "next_threshold_pts": 19000,
+    "points_to_next_threshold": 567,
+    "crossed_this_run": []
+  },
+  "publication_learning": {
+    "inherited": {
+      "scientific_milestone_ids": [
+        "Q052-SCI-V169-OPACITY42"
+      ],
+      "point_milestone_ids": [],
+      "publication_id": "Q052-V169-OPACITY42-PUBLIC-R1",
+      "package": "Q052_SOME_V169.zip",
+      "stage": "PREPARED",
+      "journal_entry_state": "INTEGRATED",
+      "learning_sha256": "ea14ac92ff90f77feaf1dfdf2ee56bc9571b1059cae759b74441b1930906b3bc",
+      "pending_packages": [],
+      "externally_published": false
+    },
+    "new_scientific_milestone_ids": [],
+    "new_point_milestone_ids": [],
+    "external_publication_status": "NOT_VERIFIED",
+    "new_package_status": "NOT_DUE"
+  },
+  "next_task": {
+    "task_id": "LOCAL-Q052-V171-PAIRED-OPACITY-PROFILE42",
+    "engine": "BUBBLEVERSE.MATHEMATICS 2.4.0",
+    "engine_ref": {
+      "path": "Bubbleverse_Matematikmotor_2.4.0.md",
+      "size_bytes": 88593,
+      "sha256": "d7ca683f5c87514655eb46c67a720b0029fcd078ef05ee4a389b1bfc5dfa704b"
+    },
+    "engine_library_file_id": "libfile_541f77fd74848191bc2a606ab9b410d7",
+    "objective": "Bound the paired source-real opacity-profile error on the same 42-cell prefix from z=810, or identify its first exact missing mathematical prerequisite.",
+    "materiality": "The profile term is a missing contribution to the error on native minus source-real paired optical depth. A valid enclosure closes this dependency on its certified domain; an exact blocker prevents false use of the small V169 measure-only term. Neither result closes full Q052 by itself.",
+    "allowed_variables": [
+      "Certified subdivisions, outward interval arithmetic, direct paired source-real quadrature or a mathematically equivalent profile enclosure."
+    ],
+    "objective_detail": [
+      "Use same physical z endpoints per cell. Let h*=∫dz/H_B★ with positive orientation high-to-low and I*_pair=∫ K(1+z)^2 Δx_e,B★(z)/H_B★(z) dz over the positive z interval, with K=n_H0 sigma_T Mpc_m verified from the pinned source and Δ=L−R. Verify the source opacity law and convention before evaluating it.",
+      "Then the exact missing paired term is h*·(A_native,L−A_native,R)−I*_pair. Direct same-redshift quadrature avoids having to bound two separate time-to-redshift inverses. If h* shares uncertain factors with I*_pair or d, preserve dependence when feasible; conservative interval operations must never assume independent errors.",
+      "Inventory eligible source-real Δx_e enclosures on the exact cell domain and certified H_B★ input. Historical V105 covers only an overlapping [750,800] optical pilot and is not by itself a per-cell electron/opacity certificate on [z_4819,810]. Reuse an existing bound only where its hypotheses and domain are verified from the underlying certificate. V167 spacing, V168 archived splines and V169 means determine the available timing/native inputs, not I*_pair.",
+      "Use cropped row 4860 as first gate. If applicable coverage is missing there or elsewhere, record the first gap, exact state/input required, verified prefix and what existing bounds fail to supply. Do not start a new CLASS or HPC workflow in this task."
+    ],
+    "frozen": [
+      "Pinned source commit 5a131c91d657dd9a7c6364cc45b038710f8d0d97; parameter capture SHA-256 2514e250d20c456530be63e790a079176293a87a82c927b1e748d1eec405da9b; admitted common B★, positivity of H, matched validated z=810 state and the original experiment q=xHeII=10^-6 versus q=0.",
+      "Use the archived L/R arm mapping; verify sign against frozen V149 receipts before applying any source-real electron-difference bound. Preserve positive optical-depth convention and units.",
+      "Keep the V167 signed spacing boxes and V169 normalized native splines, clipped row 4860 start, rows 4860…4819 and V169 paired spacing contribution fixed.",
+      "Preserve Q051 criteria, historical runs, domain and prefixes; no change to physical or numerical configuration."
+    ],
+    "success": "Check the profile decomposition and arm convention; deliver signed outward per-cell and prefix paired boxes for the verified domain, full 42-cell coverage if all prerequisites hold, with reproducible domain/endpoint, units and rounding checks.",
+    "failure": "On first missing source prerequisite, record a bounded partial or blocked outcome with row, z-domain, exact missing input/assumption and source references. An interval contradiction must preserve both input boxes and first witness. Neither outcome falsifies Q052.",
+    "stop": "Stop upon a reviewed 42-cell enclosure or the first precisely located blocking prerequisite after preserving a certified prefix. Do not repeat V169 or expand beyond these 42 cells.",
+    "execution_profile": {
+      "available": [
+        "Local Python 3, exact arithmetic",
+        "GitHub connector, pinned blobs",
+        "Current interactive analysis",
+        "Web / scientific connectors available if materially useful"
+      ],
+      "recommended_mode": "General for intake; high reasoning for the mathematical dependency and proof",
+      "reasoning_level": "High for V171 if selectable; actual runtime setting NOT DOCUMENTED",
+      "execution_style": "Bounded local mathematical analysis, with read-only project lookup",
+      "tools": [
+        "Python rational and outward interval arithmetic",
+        "GitHub or verified offline copies"
+      ],
+      "optional": [
+        "Pinned source code retrieval if needed"
+      ],
+      "limitations": "No additional native run authorized by this handoff. No claim to know the full ChatGPT UI model catalog."
+    }
+  },
+  "repository_memory": {
+    "repository": "https://github.com/Morfindien/Bubbleverse",
+    "branch": "main",
+    "base_commit_sha": "c6c7f5b408f457908d226c9f64b28a18b40b84bc",
+    "source_freshness": "VERIFIED_PINNED_INPUT_BLOBS",
+    "sync_status": "USER_UPLOAD_PENDING",
+    "current_state_applied": false,
+    "commit_sha": null,
+    "pull_request_url": null,
+    "destination": "repository root, new versioned files; verify again against current main before any upload",
+    "journal_path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V170.md",
+    "current_state_path": null,
+    "existing_index_paths_status": "NOT_VERIFIED; reconcile existing indexes when applying memory update",
+    "cross_reference_paths": [
+      "Q052_RESULTATINDTAG_OPGAVE_V169.json",
+      "Q052_OPACITETSCERTIFIKAT_V169.json",
+      "Q052_REPRODUKTION_V169.zip",
+      "Q052_EVIDENS_V170.json",
+      "Q052_MATEMATIKOPGAVE_V170.json"
+    ],
+    "profile_dependency": "Q052-V168-OPEN-OPACITY-PROFILE",
+    "historical_records": "append-only; no replacements",
+    "proposed_case_update": {
+      "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+      "current_q": "Q052",
+      "source_version": "V169",
+      "status_version": "V170",
+      "lifecycle": "ACTIVE",
+      "scientific_status": "INCONCLUSIVE",
+      "next_engine": "BUBBLEVERSE.MATHEMATICS 2.4.0",
+      "next_task_id": "LOCAL-Q052-V171-PAIRED-OPACITY-PROFILE42",
+      "activity_event_id": "Q052-ACTIVITY-V170-OPACITY42-INTAKE"
+    }
+  }
+}

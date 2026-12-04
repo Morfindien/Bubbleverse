@@ -1,0 +1,201 @@
+{
+  "contract_id": "Q052_INGESTION_TO_MATH_V1",
+  "schema_version": "3.1.0",
+  "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+  "current_q": "Q052",
+  "target_q": "Q052",
+  "exact_question": "Under the pinned hillipop-ede_n3 source/configuration, the same fixed admitted common background and matched validated z=810 start state used by Q051, does the actual native CLASS/P6 low-z implementation produce q=xHeII=10^-6 versus q=0 electron-fraction and Thomson-optical-depth histories that are reproducible, trajectory-consistent with the literal source-real dynamics, and contained within Q051's uniform analytic bounds; and what are the realized sup|Delta x_e| and sup|Delta tau_T| with a validated numerical error certificate?",
+  "engine": "BUBBLEVERSE.MATHEMATICS 2.4.0",
+  "origin_engine": "BUBBLEVERSE.RESULT_INGESTION_ROUTING 2.4.0",
+  "source_state_version": "V170",
+  "target_state_version": "V171",
+  "created_at_utc": "2026-12-04T04:34:23+00:00",
+  "created_at_local": "2026-12-04T05:34:23+01:00",
+  "handoff_id": "Q052-V170-PROFILE42-TO-MATHEMATICS",
+  "task_id": "LOCAL-Q052-V171-PAIRED-OPACITY-PROFILE42",
+  "origin_task_id": "LOCAL-Q052-V170-INGEST-OPACITY42",
+  "source_commit": "5a131c91d657dd9a7c6364cc45b038710f8d0d97",
+  "capture_sha256": "2514e250d20c456530be63e790a079176293a87a82c927b1e748d1eec405da9b",
+  "scientific_status": "INCONCLUSIVE",
+  "workflow_status": "READY_FOR_HANDOFF",
+  "technical_status": "PASS_CONDITIONAL_SCOPED",
+  "continue_same_q": true,
+  "completion_gate": {
+    "closed": false,
+    "status": "NOT_SATISFIED",
+    "reason": "Source-real opacity profile contribution, full-domain trajectory consistency and both realized suprema with validated errors are unresolved. The Q051 comparison is not yet a full certified test."
+  },
+  "self_fingerprint_convention": "SHA-256 compact UTF-8 key-sorted JSON without fingerprint_sha256",
+  "journal_ref": {
+    "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V170.md",
+    "size_bytes": 10036758,
+    "sha256": "bcc2256b2e5699855cf315e47e54bee3816496b02a756a4e970607d3c2272c17"
+  },
+  "report_ref": {
+    "path": "Q052_KORT_RESULTAT_V170.md",
+    "size_bytes": 5932,
+    "sha256": "a9e8c90fc4cce336e4458c1940446524dbfc1227ef0617df5d3c5edb3cd85bd2"
+  },
+  "evidence_ref": {
+    "path": "Q052_EVIDENS_V170.json",
+    "size_bytes": 24063,
+    "sha256": "273292f189fc55c02a035e9fe0c7e6b52b817dccea54de4daf8b83d3f17035fb"
+  },
+  "verified_inputs": [
+    {
+      "path": "Q052_OPACITETSCERTIFIKAT_V169.json",
+      "size_bytes": 226610,
+      "sha256": "c32dcbc431b25d5714ee18a44eae1aba2ea4c35e4bbb1973138f5998aad06c78"
+    },
+    {
+      "path": "Q052_REPRODUKTION_V169.zip",
+      "size_bytes": 108935,
+      "sha256": "d06a264dab24b8735ad9f66686973d73a2bbc5c07e501b7cb2472d2693213412"
+    },
+    {
+      "path": "Q052_EVIDENS_V168.json",
+      "size_bytes": 35925,
+      "sha256": "2b2550b4794836242bd5ebb2b35998d02b68f54c6afcf0877c9109387edd22af"
+    },
+    {
+      "path": "Q052_TIDSCERTIFIKAT_V167.json",
+      "size_bytes": 246155,
+      "sha256": "038d1d544ff883ab0a99feb14a8494902a56e7afd00ce4b722e457e55260b234"
+    },
+    {
+      "path": "Q052_RESULTATINDTAG_OPGAVE_V169.json",
+      "size_bytes": 12940,
+      "sha256": "3a3f5ac27ca21b84436da8534ff85dbeef6cffb2fbad050acdabd2dc05df102e"
+    },
+    {
+      "path": "Bubbleverse_Matematikmotor_2.4.0.md",
+      "size_bytes": 88593,
+      "sha256": "d7ca683f5c87514655eb46c67a720b0029fcd078ef05ee4a389b1bfc5dfa704b"
+    }
+  ],
+  "point_event": {
+    "ledger_id": "Q052",
+    "ledger_version": "V170",
+    "parent_ledger_version": "V169",
+    "run_id": "LOCAL-Q052-V170-INGEST-OPACITY42",
+    "activity_event_id": "Q052-ACTIVITY-V170-OPACITY42-INTAKE",
+    "previous_event_id": "Q052-ACTIVITY-V169-OPACITY42",
+    "parent_total_pts": 18394,
+    "assessed_run_points": 39,
+    "assessment_breakdown": {
+      "analysis": 12,
+      "calculation": 3,
+      "research": 9,
+      "validation": 15
+    },
+    "assessment_confidence": "HEURISTIC",
+    "assessment_basis": "12 analysis: scope, source-real paired dependency and route; 3 calculation: exact arithmetic audit execution; 9 source work: recover exact package and match project blobs; 15 validation: archived replay, sign, six maxima, 42 prefixes, frozen scope, case and ledger reconciliation. No native run; inherited science and publication not counted.",
+    "total_pts": 18433,
+    "next_threshold_pts": 19000,
+    "points_to_next_threshold": 567,
+    "crossed_this_run": []
+  },
+  "publication_learning": {
+    "inherited": {
+      "scientific_milestone_ids": [
+        "Q052-SCI-V169-OPACITY42"
+      ],
+      "point_milestone_ids": [],
+      "publication_id": "Q052-V169-OPACITY42-PUBLIC-R1",
+      "package": "Q052_SOME_V169.zip",
+      "stage": "PREPARED",
+      "journal_entry_state": "INTEGRATED",
+      "learning_sha256": "ea14ac92ff90f77feaf1dfdf2ee56bc9571b1059cae759b74441b1930906b3bc",
+      "pending_packages": [],
+      "externally_published": false
+    },
+    "new_scientific_milestone_ids": [],
+    "new_point_milestone_ids": [],
+    "external_publication_status": "NOT_VERIFIED",
+    "new_package_status": "NOT_DUE"
+  },
+  "memory_update": {
+    "repository": "https://github.com/Morfindien/Bubbleverse",
+    "branch": "main",
+    "base_commit_sha": "c6c7f5b408f457908d226c9f64b28a18b40b84bc",
+    "source_freshness": "VERIFIED_PINNED_INPUT_BLOBS",
+    "sync_status": "USER_UPLOAD_PENDING",
+    "current_state_applied": false,
+    "commit_sha": null,
+    "pull_request_url": null,
+    "destination": "repository root, new versioned files; verify again against current main before any upload",
+    "journal_path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V170.md",
+    "current_state_path": null,
+    "existing_index_paths_status": "NOT_VERIFIED; reconcile existing indexes when applying memory update",
+    "cross_reference_paths": [
+      "Q052_RESULTATINDTAG_OPGAVE_V169.json",
+      "Q052_OPACITETSCERTIFIKAT_V169.json",
+      "Q052_REPRODUKTION_V169.zip",
+      "Q052_EVIDENS_V170.json",
+      "Q052_MATEMATIKOPGAVE_V170.json"
+    ],
+    "profile_dependency": "Q052-V168-OPEN-OPACITY-PROFILE",
+    "historical_records": "append-only; no replacements",
+    "proposed_case_update": {
+      "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+      "current_q": "Q052",
+      "source_version": "V169",
+      "status_version": "V170",
+      "lifecycle": "ACTIVE",
+      "scientific_status": "INCONCLUSIVE",
+      "next_engine": "BUBBLEVERSE.MATHEMATICS 2.4.0",
+      "next_task_id": "LOCAL-Q052-V171-PAIRED-OPACITY-PROFILE42",
+      "activity_event_id": "Q052-ACTIVITY-V170-OPACITY42-INTAKE"
+    }
+  },
+  "next_task": {
+    "task_id": "LOCAL-Q052-V171-PAIRED-OPACITY-PROFILE42",
+    "engine": "BUBBLEVERSE.MATHEMATICS 2.4.0",
+    "engine_ref": {
+      "path": "Bubbleverse_Matematikmotor_2.4.0.md",
+      "size_bytes": 88593,
+      "sha256": "d7ca683f5c87514655eb46c67a720b0029fcd078ef05ee4a389b1bfc5dfa704b"
+    },
+    "engine_library_file_id": "libfile_541f77fd74848191bc2a606ab9b410d7",
+    "objective": "Bound the paired source-real opacity-profile error on the same 42-cell prefix from z=810, or identify its first exact missing mathematical prerequisite.",
+    "materiality": "The profile term is a missing contribution to the error on native minus source-real paired optical depth. A valid enclosure closes this dependency on its certified domain; an exact blocker prevents false use of the small V169 measure-only term. Neither result closes full Q052 by itself.",
+    "allowed_variables": [
+      "Certified subdivisions, outward interval arithmetic, direct paired source-real quadrature or a mathematically equivalent profile enclosure."
+    ],
+    "objective_detail": [
+      "Use same physical z endpoints per cell. Let h*=∫dz/H_B★ with positive orientation high-to-low and I*_pair=∫ K(1+z)^2 Δx_e,B★(z)/H_B★(z) dz over the positive z interval, with K=n_H0 sigma_T Mpc_m verified from the pinned source and Δ=L−R. Verify the source opacity law and convention before evaluating it.",
+      "Then the exact missing paired term is h*·(A_native,L−A_native,R)−I*_pair. Direct same-redshift quadrature avoids having to bound two separate time-to-redshift inverses. If h* shares uncertain factors with I*_pair or d, preserve dependence when feasible; conservative interval operations must never assume independent errors.",
+      "Inventory eligible source-real Δx_e enclosures on the exact cell domain and certified H_B★ input. Historical V105 covers only an overlapping [750,800] optical pilot and is not by itself a per-cell electron/opacity certificate on [z_4819,810]. Reuse an existing bound only where its hypotheses and domain are verified from the underlying certificate. V167 spacing, V168 archived splines and V169 means determine the available timing/native inputs, not I*_pair.",
+      "Use cropped row 4860 as first gate. If applicable coverage is missing there or elsewhere, record the first gap, exact state/input required, verified prefix and what existing bounds fail to supply. Do not start a new CLASS or HPC workflow in this task."
+    ],
+    "frozen": [
+      "Pinned source commit 5a131c91d657dd9a7c6364cc45b038710f8d0d97; parameter capture SHA-256 2514e250d20c456530be63e790a079176293a87a82c927b1e748d1eec405da9b; admitted common B★, positivity of H, matched validated z=810 state and the original experiment q=xHeII=10^-6 versus q=0.",
+      "Use the archived L/R arm mapping; verify sign against frozen V149 receipts before applying any source-real electron-difference bound. Preserve positive optical-depth convention and units.",
+      "Keep the V167 signed spacing boxes and V169 normalized native splines, clipped row 4860 start, rows 4860…4819 and V169 paired spacing contribution fixed.",
+      "Preserve Q051 criteria, historical runs, domain and prefixes; no change to physical or numerical configuration."
+    ],
+    "success": "Check the profile decomposition and arm convention; deliver signed outward per-cell and prefix paired boxes for the verified domain, full 42-cell coverage if all prerequisites hold, with reproducible domain/endpoint, units and rounding checks.",
+    "failure": "On first missing source prerequisite, record a bounded partial or blocked outcome with row, z-domain, exact missing input/assumption and source references. An interval contradiction must preserve both input boxes and first witness. Neither outcome falsifies Q052.",
+    "stop": "Stop upon a reviewed 42-cell enclosure or the first precisely located blocking prerequisite after preserving a certified prefix. Do not repeat V169 or expand beyond these 42 cells.",
+    "execution_profile": {
+      "available": [
+        "Local Python 3, exact arithmetic",
+        "GitHub connector, pinned blobs",
+        "Current interactive analysis",
+        "Web / scientific connectors available if materially useful"
+      ],
+      "recommended_mode": "General for intake; high reasoning for the mathematical dependency and proof",
+      "reasoning_level": "High for V171 if selectable; actual runtime setting NOT DOCUMENTED",
+      "execution_style": "Bounded local mathematical analysis, with read-only project lookup",
+      "tools": [
+        "Python rational and outward interval arithmetic",
+        "GitHub or verified offline copies"
+      ],
+      "optional": [
+        "Pinned source code retrieval if needed"
+      ],
+      "limitations": "No additional native run authorized by this handoff. No claim to know the full ChatGPT UI model catalog."
+    }
+  },
+  "fingerprint_sha256": "16e7992280b45ec2aec884a3f2b2da3c45dcc83f113c782430b7f7caef291719"
+}
