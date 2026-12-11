@@ -1,0 +1,114 @@
+{
+  "schema_id": "bubbleverse.result_ingestion_handoff",
+  "schema_version": "3.1.0",
+  "prompt_id": "BUBBLEVERSE.RESULT_INGESTION_ROUTING",
+  "prompt_version": "2.4.0",
+  "created_at_utc": "2026-12-11T22:06:45+00:00",
+  "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+  "current_q": "Q052",
+  "target_q": "Q052",
+  "exact_question": "Under the pinned hillipop-ede_n3 source/configuration, the same fixed admitted common background and matched validated z=810 start state used by Q051, does the actual native CLASS/P6 low-z implementation produce q=xHeII=10^-6 versus q=0 electron-fraction and Thomson-optical-depth histories that are reproducible, trajectory-consistent with the literal source-real dynamics, and contained within Q051's uniform analytic bounds; and what are the realized sup|Delta x_e| and sup|Delta tau_T| with a validated numerical error certificate?",
+  "handoff_id": "Q052-V184-INGEST-e1d6fe4e816088c7d57da0cb6564204bd3d78766d855f8a15320323c88700dfe",
+  "source_state_version": "V184",
+  "target_state_version": "V185",
+  "case_lifecycle": "ACTIVE",
+  "scientific_state": "INCONCLUSIVE",
+  "technical_state": "PASS_CONDITIONAL_SCOPED",
+  "workflow_state": "READY_FOR_HANDOFF",
+  "selected_next_engine_id": "BUBBLEVERSE.MATHEMATICS",
+  "next_engine_version": "2.4.0",
+  "engine_ref": {
+    "path": "Bubbleverse_Matematikmotor_2.4.0 (17).md",
+    "size_bytes": 88593,
+    "sha256": "d7ca683f5c87514655eb46c67a720b0029fcd078ef05ee4a389b1bfc5dfa704b"
+  },
+  "evidence_cutoff": "V183 plus V184 intake audit",
+  "journal_ref": {
+    "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V184.md",
+    "size_bytes": 10239328,
+    "sha256": "46871b36a3478bc6cd24b4a0a0456074586943a26cedca1c56ecfc6f8d1bd625"
+  },
+  "evidence_ref": {
+    "path": "Q052_EVIDENS_V184.json",
+    "size_bytes": 5050,
+    "sha256": "bc238705764c20fdaada87f1ec64b19a08002acb34991e5a8fb9d69fa2655f6e"
+  },
+  "report_ref": {
+    "path": "Q052_KORT_RESULTAT_V184.md",
+    "size_bytes": 5241,
+    "sha256": "2836c7ff6d533154e77fab960413168f003204731c2828a4edcae4caaeedf03f"
+  },
+  "replay_ref": {
+    "path": "Q052_KONTROLGRUNDLAG_V184.zip",
+    "size_bytes": 3215,
+    "sha256": "7e811bb806071d73544e03c38d8f207722912e92bc9af1964e19e1b8e2d3709e"
+  },
+  "question_activity_points": {
+    "ledger_id": "Q052",
+    "parent_ledger_version": "V183",
+    "ledger_version": "V184",
+    "run_id": "LOCAL-Q052-V184-INGEST-EIGHTH-PREFIX-SIGN",
+    "activity_event_id": "Q052-ACTIVITY-V184-EIGHTH-SIGN-INTAKE",
+    "previous_event": "LOCAL-Q052-V183-EIGHTH-PREFIX-SOURCE-UPPER",
+    "parent_total_pts": 19244,
+    "assessed_run_points": 42,
+    "assessment_breakdown": {
+      "inputkontrol": 8,
+      "kontaktberegning": 16,
+      "optik_og_genkoersel": 18
+    },
+    "assessment_basis": "Heuristisk aktivitetsskøn uden pakning og tidligere arbejde.",
+    "total_pts": 19286,
+    "cycle_progress": 286,
+    "next_threshold_pts": 20000,
+    "points_to_next_threshold": 714,
+    "crossed_this_run": []
+  },
+  "publication_learning": {
+    "prior_milestone": "Q052-SCI-V183-EIGHTH-SIGN",
+    "prior_package": "Q052-V183-EIGHTH-SIGN-PUBLIC-R1",
+    "prior_package_ref": {
+      "path": "Q052_SOME_V183.zip",
+      "size_bytes": 5518,
+      "sha256": "2ea4c8c4de415d5e821129fa82df353eba961ed6db244650a0205a2e52e89fef"
+    },
+    "journal_entry_verified": true,
+    "canonical_learning_sha256": "38c0756958e2c60c5366c31986fccc6dd2b0ea9fd686b62ee12a835eed4d4c41",
+    "stage": "PREPARED",
+    "published": "NOT_VERIFIED",
+    "new_scientific_milestones": [],
+    "new_point_milestones": [],
+    "package_creation_status": "NOT_DUE"
+  },
+  "completion_gate_satisfied": false,
+  "completion_gate_reason": "Den fulde native bane, de kontinuerte realiserede suprema for Δxₑ og Δτₜ med valideret numerisk fejl og den fulde sammenligning med Q051 er åbne. Ved z=810 mangler en direkte gemt optisk værdi.",
+  "next_task": {
+    "task_id": "LOCAL-Q052-V185-NINTH-PREFIX-SOURCE-UPPER",
+    "objective": "Test det niende kumulative endepunkt, række 4851, fra den samme eksportstart ved række 4860. Viderefør det dokumenterede underskud fra række 4852 gennem V62-række 7 i begge arme. Brug matchende z-knuder, temperatur- og kontaktkontrol og positiv optisk integration. Hvis kun niende celle ikke rækker, kvantificér restgabet, og afprøv en skarpere dokumenteret grænse på allerede dækkede celler, uden at svække de otte optagne fortegn.",
+    "row": 4851,
+    "domain_z": [
+      "7082658081946993/8796093022208",
+      "7087034138225541/8796093022208"
+    ],
+    "D9": "12248997433/36028797018963968",
+    "required_reduction_strictly_greater_than": "13762270008846579050090457485437587983501539244592722208615308792773910382768114868852612834834883062984512718411216726336515264197155202031503766633337621824332322124814644545403342856901802443148379553494557572251226087385086931548698069282687129694185151213723994467915938592694777456596843941015347788910673094149889019219286818163899/8145134253789435645677756934962913743247862383363936783794640574873474302461050229032217887104011146736717194748608087982100258610776976051779826318694510586782644108240197045232011540933301486123561985879854280148413359402706936171123039272928614343837972137784435738137270456265311191925531808252605790677372225743570862080000000000000000000000",
+    "inherited_upper_8": "2469238549631910377450083777936987286582092414754815628096231202349909243138713077274980596968152385666248319669399163014839359022552130424420481740210640734560124981067431639187281378520797939494600781845297430132143173385222366639705973310366908834061211099465642231337841560572093192677844135629961846068978803836723354619219286818163899/8145134253789435645677756934962913743247862383363936783794640574873474302461050229032217887104011146736717194748608087982100258610776976051779826318694510586782644108240197045232011540933301486123561985879854280148413359402706936171123039272928614343837972137784435738137270456265311191925531808252605790677372225743570862080000000000000000000000",
+    "entry_deficit": "88555105072482950718296073755324277329/3152750014233218159290412802506750000000000000",
+    "inputs": [
+      "V183 certificate",
+      "V184 evidence",
+      "V183 replay inputs V62/V105/V167/V173/V175",
+      "full journal V184"
+    ],
+    "fixed": [
+      "common admitted background",
+      "matched start",
+      "L minus R",
+      "rows 4860 through 4851"
+    ],
+    "success": "Strict positive signed lower bound, or narrower certified enclosure and quantified remaining gap.",
+    "failure": "Report first missing or incompatible premise; preserve all eight earlier results.",
+    "stop": "After the ninth prefix sign or quantified limitation. No new native runs."
+  },
+  "github_sync": "USER_UPLOAD_PENDING"
+}
