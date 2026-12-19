@@ -1,0 +1,78 @@
+{
+  "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+  "current_q": "Q052",
+  "target_q": "Q052",
+  "source_version": "V189",
+  "target_version": "V190",
+  "created_at_utc": "2026-12-19T02:31:27+00:00",
+  "scientific_state": "INCONCLUSIVE",
+  "workflow_state": "READY_FOR_HANDOFF",
+  "technical_state": "PASS_CONDITIONAL_SCOPED",
+  "selected_next_engine_id": "BUBBLEVERSE.RESULT_INGESTION_ROUTING",
+  "next_engine_version": "2.4.0",
+  "completion_gate_satisfied": false,
+  "continue_same_q": true,
+  "exact_question": "Under the pinned hillipop-ede_n3 source/configuration, the same fixed admitted common background and matched validated z=810 start state used by Q051, does the actual native CLASS/P6 low-z implementation produce q=xHeII=10^-6 versus q=0 electron-fraction and Thomson-optical-depth histories that are reproducible, trajectory-consistent with the literal source-real dynamics, and contained within Q051's uniform analytic bounds; and what are the realized sup|Delta x_e| and sup|Delta tau_T| with a validated numerical error certificate?",
+  "case_lifecycle": "ACTIVE",
+  "next_task": "Efterprøv V189 for Q052 ved række 4849. Afstem D₁₁ fra begge historikker, V187’s udgang optaget i V188, nabotider 4848 og 4850, H-enheder, V62-række 9 samt elektronloftet. Efterprøv først den grove grænse og dernæst de 16 delintervaller og den ellevte celle alene. Optag kun summens positive fortegn ved gyldige præmisser og D₁₁ > U₁₁. Stop ved første brist eller efter én begrundet afgørelse.",
+  "engine_ref": {
+    "path": "Bubbleverse_Result_Ingestion_Routing_Engine_v2.4.0.md",
+    "size_bytes": 129719,
+    "sha256": "2247e2929c8049618debff9c81b10f15a8b49c2eb06786d3119bf26c434196be"
+  },
+  "engine_location": "Q052_REPRODUKTION_V189.zip",
+  "task_id": "LOCAL-Q052-V190-INGEST-ELEVENTH-PREFIX-SIGN",
+  "origin_run": "LOCAL-Q052-V189-ELEVENTH-PREFIX-SOURCE-UPPER",
+  "certificate": {
+    "path": "Q052_PRAEFIKSCERTIFIKAT_V189.json",
+    "size_bytes": 19680,
+    "sha256": "21720c63f8aab68bbab3452b9bc243563adb3658c102c66daaf96365f1b083de"
+  },
+  "reproduction": {
+    "path": "Q052_REPRODUKTION_V189.zip",
+    "size_bytes": 7574268,
+    "sha256": "8a51f1de48d33c6f1095d52afad4a155a774f3a969aca86ce113abc1f19b39c8"
+  },
+  "journal": {
+    "path": "Q052_MATEMATIK_OG_SAMLET_JOURNAL_V189.md",
+    "size_bytes": 10302165,
+    "sha256": "4bcf36f736f588aa00a67827dd18a1b722a59fb41245928462756a2b40ecc2ed"
+  },
+  "report": {
+    "path": "Q052_KORT_RESULTAT_V189.md",
+    "size_bytes": 9351,
+    "sha256": "ef59e9a21a42df2afc3a93949ffb969a188f1065fa5c1eebf6cd600e64545073"
+  },
+  "publication": {
+    "path": "Q052_SOME_V189.zip",
+    "size_bytes": 10194,
+    "sha256": "72e06aa695605d9893b3b3d5e7f32cde5585af79f3bb112a1f862efc9f92ff78"
+  },
+  "output_manifest": "Q052_OUTPUT_MANIFEST_V189.json",
+  "point_event": {
+    "run_id": "LOCAL-Q052-V189-ELEVENTH-PREFIX-SOURCE-UPPER",
+    "activity_event_id": "Q052-ACTIVITY-V189-ELEVENTH-SIGN",
+    "previous_event": "Q052-ACTIVITY-V188-TENTH-SIGN-INTAKE",
+    "parent_total": 19482,
+    "assessed_run_points": 40,
+    "breakdown": {
+      "input_and_neighbors": 7,
+      "rate_contact_and_crosscheck": 18,
+      "optical_bounds_and_replay": 15
+    },
+    "basis": "Heuristisk skøn for den nye celle. Ingen dobbeltregning af V188, genlevering, pakning og formidling.",
+    "total_pts": 19522,
+    "cycle_progress": 522,
+    "next_threshold_pts": 20000,
+    "points_to_next_threshold": 478,
+    "crossed": []
+  },
+  "scientific_milestone": "Q052-SCI-V189-ELEVENTH-SIGN",
+  "publication_id": "Q052-V189-ELEVENTH-SIGN-PUBLIC-R1",
+  "publication_stage": "PREPARED_NOT_POSTED",
+  "no_repeat": "Do not award V189 points or regenerate the same milestone on intake.",
+  "stop": "First missing premise or one scoped decision. Do not start a later Q.",
+  "success": "Exact positive sign for 4860 to 4849, shared B★, no stronger claim.",
+  "inconclusive": "Unverified transfer, inconsistent identity or a bound containing zero.",
+  "handoff_status": "PREPARED_NOT_DISPATCHED"
+}
