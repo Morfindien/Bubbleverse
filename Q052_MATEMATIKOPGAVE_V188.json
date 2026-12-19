@@ -1,0 +1,251 @@
+{
+  "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+  "current_q": "Q052",
+  "target_q": "Q052",
+  "exact_question": "Under the pinned hillipop-ede_n3 source/configuration, the same fixed admitted common background and matched validated z=810 start state used by Q051, does the actual native CLASS/P6 low-z implementation produce q=xHeII=10^-6 versus q=0 electron-fraction and Thomson-optical-depth histories that are reproducible, trajectory-consistent with the literal source-real dynamics, and contained within Q051's uniform analytic bounds; and what are the realized sup|Delta x_e| and sup|Delta tau_T| with a validated numerical error certificate?",
+  "created_at_utc": "2026-12-19T02:22:24+00:00",
+  "case_lifecycle": "ACTIVE",
+  "scientific_state": "INCONCLUSIVE",
+  "technical_state": "PASS_CONDITIONAL_SCOPED",
+  "workflow_state": "READY_FOR_HANDOFF",
+  "disposition": "CONTINUE",
+  "completion_gate_satisfied": false,
+  "schema_id": "bubbleverse.result_ingestion_handoff",
+  "schema_version": "3.1.0",
+  "prompt_id": "BUBBLEVERSE.RESULT_INGESTION_ROUTING",
+  "prompt_version": "2.4.0",
+  "handoff_id": "Q052-V188-INGEST-29de4ee697c6fb85ed3c45b7411579d036057ba9872cae0cf1346de085be5eec",
+  "source_state_version": "V188",
+  "target_state_version": "V189",
+  "source_version": "V188",
+  "target_version": "V189",
+  "evidence_cutoff": "Q052 V187 plus V188 scoped intake",
+  "epistemic_status": "INCONCLUSIVE",
+  "ingestion_state": "INGESTED_ONCE",
+  "new_result_ids": [
+    "Q052-V188-INGEST-29de4ee697c6fb85ed3c45b7411579d036057ba9872cae0cf1346de085be5eec"
+  ],
+  "selected_next_engine_id": "BUBBLEVERSE.MATHEMATICS",
+  "next_engine_version": "2.4.0",
+  "engine_ref": {
+    "path": "Bubbleverse_Matematikmotor_2.4.0 (18).md",
+    "size_bytes": 88593,
+    "sha256": "d7ca683f5c87514655eb46c67a720b0029fcd078ef05ee4a389b1bfc5dfa704b"
+  },
+  "engine_registry_ref": "Q052_KONTROLGRUNDLAG_V188.zip → Bubbleverse_Matematikmotor_2.4.0 (18).md",
+  "execution_profile_ref": "Q052_EVIDENS_V188.json#/execution_profile",
+  "journal_ref": {
+    "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V188.md",
+    "size_bytes": 10286866,
+    "sha256": "aeb53b7cad2c6f8240cc48bec7ddc25974d80cbc28d8d194378192dc1f117667"
+  },
+  "evidence_ref": {
+    "path": "Q052_EVIDENS_V188.json",
+    "size_bytes": 26233,
+    "sha256": "8513d1f8f4c6bffc255e2932499bc25fca8eaf03b82ea5d2416b8a6842112bbe"
+  },
+  "report_ref": {
+    "path": "Q052_KORT_RESULTAT_V188.md",
+    "size_bytes": 6831,
+    "sha256": "38d140e370fd615343e5116100df2d9c872f6b35e6db8b5308b0ce4d2cf9f3a6"
+  },
+  "replay_ref": {
+    "path": "Q052_KONTROLGRUNDLAG_V188.zip",
+    "size_bytes": 10915016,
+    "sha256": "49d3e1b81c0f57539fd9c874b5b616bd593f343a5c9ab792762fe41c7af51c29"
+  },
+  "source_register_ref": "Q052_EVIDENS_V188.json#/source_register",
+  "claim_evidence_map_ref": "Q052_EVIDENS_V188.json#/claim_evidence_map",
+  "result_provenance_ref": "Q052_EVIDENS_V188.json",
+  "anomaly_tension_registry_ref": "Q052_EVIDENS_V188.json#/anomalies",
+  "completed_task_ledger_ref": "Q052_EVIDENS_V188.json#/completed",
+  "route_history_ref": "Q052_EVIDENS_V188.json#/route_history",
+  "integrity_manifest_ref": "Q052_OUTPUT_MANIFEST_V188.json",
+  "closure_snapshot_ref": "NOT_CLOSED",
+  "what_changed": [
+    "V187 accepted conditionally through 4850. No individual sign assigned to the tenth interval or z=810 reconstruction."
+  ],
+  "frozen_configuration_refs": [
+    "5a131c91d657dd9a7c6364cc45b038710f8d0d97",
+    "2514e250d20c456530be63e790a079176293a87a82c927b1e748d1eec405da9b",
+    "Q050-COMMON-BACKGROUND-92de319899bf911563aff4d1"
+  ],
+  "open_material_uncertainties": [
+    "En fuld valideret bane, de realiserede kontinuerte maksima for |Δxₑ| og |Δτₜ| og sammenligningen med Q051 mangler. Ved z = 810 findes ingen direkte eksporteret optisk dybde."
+  ],
+  "missing_information": [
+    "Certified trajectory errors and suprema",
+    "No direct export at 810"
+  ],
+  "next_task": {
+    "task_id": "LOCAL-Q052-V189-ELEVENTH-PREFIX-SOURCE-UPPER",
+    "objective": "Afgræns D₁₁−I₁₁ ved række 4849 fra den samme gemte start 4860. Viderefør V187’s udgang ved række 4850 gennem V62-række 9 i begge arme. Brug 4848 kun som ny nabo. Efterprøv tid, H, temperatur, kontakt og positiv optisk integration. Bevar de ti optagne fortegn. Ved manglende fortegn angives restgabet og første begrænsende led.",
+    "row": 4849,
+    "domain_z": [
+      "884238246173737/1099511627776",
+      "1769570506417111/2199023255552"
+    ],
+    "D11": "3713526259/9007199254740992",
+    "inherited_upper_10": "51305302883304462389717149860384667346754641164263518884898862330414841769420617325732510580815543061358937798709408745842400703528766226264117185148600566904850110773174014468767541744975054730125696963948011013612756881637369301269701691781824720569876517005032611874136997015657774317831188956429102119439332382868803210967677866045918246546233893858755199981494452413/136620386475654773056880611119228478696224363068427136884518900200234362685231036358769967467087050057969263466975688968105785447176338597768995992886163162568293918490895421349570270941697567889503686422292946907106710798630682304493431627195157967781008011050140763653008437930257239028493200001587088919908938205805922064553279815870947796862739561840640000000000000000000000",
+    "entry_deficit": "810371186038549673310461209447525131757/16773251639418173543369958526183000000000000000",
+    "required_reduction_strictly_greater_than": "237883257341335061459409857458251714279955863815662003718977116333819167009217099155334053082952311366693858014511928631431920426362358992212395524601035979321117376269652014688968574495813502975901627366712094471597123238987902997196811058358619674635101785049526230663608199894752593880681093334870304580890915359953539410668958293379770983882643221955199981494452413/136620386475654773056880611119228478696224363068427136884518900200234362685231036358769967467087050057969263466975688968105785447176338597768995992886163162568293918490895421349570270941697567889503686422292946907106710798630682304493431627195157967781008011050140763653008437930257239028493200001587088919908938205805922064553279815870947796862739561840640000000000000000000000",
+    "initial_cap_11": "6300231185484291762113376781478165318747804539795675530731621150669209238630804017027494616683440020894866360308269929859579353644855032290235730169/163669530394807093500659484841379957610832102302153239474164568404806689820233727744163504616295207857544334206378003550460862827294269652666426379468800000",
+    "inputs": [
+      "Q052_INGESTION_OG_SAMLET_JOURNAL_V188.md",
+      "Q052_EVIDENS_V188.json",
+      "Q052_KONTROLGRUNDLAG_V188.zip → Q052_V187_KOMPLET.zip → Q052_REPRODUKTION_V187.zip → data/",
+      "Q052_PRAEFIKSCERTIFIKAT_V187.json"
+    ],
+    "fixed": [
+      "hillipop-ede_n3",
+      "B★",
+      "L−R",
+      "q=10⁻⁶ versus 0",
+      "z=810 matched state",
+      "export anchor 4860",
+      "V187 inherited premises"
+    ],
+    "allowed": "Skærp dokumenterede intervalgrænser inden for den fastlåste model. Hold W51-M1 særskilt.",
+    "success": "Strengt positiv nedre grænse eller dokumenteret skarpere interval og restgab.",
+    "failure": "Stop ved første uforenelige eller ubekræftede nødvendige præmis. Nul i intervallet betyder uafgjort.",
+    "stop": "Efter ét endepunkt eller første brist. Ingen ny simulering eller næste Q.",
+    "fingerprint_sha256": "a54b8d3b71536cb4db2bda7d2ccb4cb86884261f458b959d47279837ec88dd25"
+  },
+  "success_condition": "Strengt positiv nedre grænse eller dokumenteret skarpere interval og restgab.",
+  "failure_or_falsification_condition": "Stop ved første uforenelige eller ubekræftede nødvendige præmis. Nul i intervallet betyder uafgjort.",
+  "stop_condition": "Efter ét endepunkt eller første brist. Ingen ny simulering eller næste Q.",
+  "completion_gate_reason": "En fuld valideret bane, de realiserede kontinuerte maksima for |Δxₑ| og |Δτₜ| og sammenligningen med Q051 mangler. Ved z = 810 findes ingen direkte eksporteret optisk dybde.",
+  "handoff_completeness": "COMPLETE_FOR_SCOPED_TASK",
+  "writeback_status": "USER_UPLOAD_PENDING",
+  "delivery_status": "PREPARED_NOT_DISPATCHED",
+  "operator_gate": "No automatic dispatch, posting or repository update",
+  "output_file_refs": [
+    {
+      "path": "Q052_KORT_RESULTAT_V188.md",
+      "size_bytes": 6831,
+      "sha256": "38d140e370fd615343e5116100df2d9c872f6b35e6db8b5308b0ce4d2cf9f3a6"
+    },
+    {
+      "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V188.md",
+      "size_bytes": 10286866,
+      "sha256": "aeb53b7cad2c6f8240cc48bec7ddc25974d80cbc28d8d194378192dc1f117667"
+    },
+    {
+      "path": "Q052_EVIDENS_V188.json",
+      "size_bytes": 26233,
+      "sha256": "8513d1f8f4c6bffc255e2932499bc25fca8eaf03b82ea5d2416b8a6842112bbe"
+    },
+    {
+      "path": "Q052_KONTROLGRUNDLAG_V188.zip",
+      "size_bytes": 10915016,
+      "sha256": "49d3e1b81c0f57539fd9c874b5b616bd593f343a5c9ab792762fe41c7af51c29"
+    }
+  ],
+  "output_manifest_ref": "Q052_OUTPUT_MANIFEST_V188.json",
+  "repository_memory": {
+    "repository_url": "https://github.com/Morfindien/Bubbleverse",
+    "repository_segment_id": "Morfindien/Bubbleverse",
+    "branch": "main",
+    "base_commit_sha": null,
+    "source_freshness": "OFFLINE_SNAPSHOT",
+    "base_scope": "Two live main blobs matched V187. Full HEAD not verified.",
+    "journal_path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V188.md",
+    "current_state_path": "NOT_VERIFIED",
+    "index_refs": [
+      "Q052_OUTPUT_MANIFEST_V188.json"
+    ],
+    "cross_reference_refs": [
+      "Q052_MATEMATIKOPGAVE_V188.json",
+      "Q052_EVIDENS_V188.json"
+    ],
+    "memory_update_ref": "Q052_OUTPUT_MANIFEST_V188.json#/repository_memory",
+    "target_paths_status": "PROPOSED_NEW_VERSIONED_ROOT_FILES",
+    "sync_status": "USER_UPLOAD_PENDING",
+    "commit_sha": null,
+    "pull_request_url": null,
+    "upload_instructions_ref": "Q052_OUTPUT_MANIFEST_V188.json#/apply",
+    "live_reads": {
+      "Q052_RESULTATINDTAG_OPGAVE_V187.json": "27136a53571abea919ec1bef07213d50993c540d",
+      "Q052_KORT_RESULTAT_V187.md": "05b5829adf5517bb2f408b518eab1b9517d62a58",
+      "Q052_OUTPUT_MANIFEST_V187.json": "HTTP 404 on main, verified from original local ZIP",
+      "Q052_OUTPUT_MANIFEST_V188.json": "HTTP 404 on main, no inference of global absence"
+    }
+  },
+  "question_activity_points": {
+    "policy_id": "bubbleverse.question_activity_some_milestones",
+    "policy_version": "2.0.0",
+    "ledger_id": "Q052",
+    "parent_ledger_version": "V187",
+    "ledger_version": "V188",
+    "ledger_ref": "Q052_INGESTION_OG_SAMLET_JOURNAL_V188.md",
+    "activation_or_migration_ref": "V187 point_event",
+    "run_id": "LOCAL-Q052-V188-INGEST-TENTH-PREFIX-SIGN",
+    "activity_event_id": "Q052-ACTIVITY-V188-TENTH-SIGN-INTAKE",
+    "previous_event": "Q052-ACTIVITY-V187-TENTH-SIGN",
+    "parent_total_pts": 19446,
+    "estimated_run_points": "NO_PRE_ESTIMATE",
+    "assessed_run_points": 36,
+    "assessment_breakdown": {
+      "input_history_and_identity": 7,
+      "neighbors_units_and_rate_bounds": 13,
+      "contact_and_integral_audit": 12,
+      "replay_and_scope": 4
+    },
+    "assessment_basis": "Skøn for én ny kontrol af V187. Ingen point for arkivering, gammel beregning eller formidling.",
+    "assessment_confidence": "Heuristic, no calibrated resource metric",
+    "inherited_event_ids": [
+      "Q052-ACTIVITY-V187-TENTH-SIGN"
+    ],
+    "newly_applied_event_ids": [
+      "Q052-ACTIVITY-V188-TENTH-SIGN-INTAKE"
+    ],
+    "total_pts": 19482,
+    "status": "APPLIED_ONCE",
+    "cycle_progress": 482,
+    "crossed_this_run": [],
+    "next_threshold_pts": 20000,
+    "points_to_next_threshold": 518
+  },
+  "some_milestones": {
+    "interval_pts": 1000,
+    "highest_threshold_reached_pts": 19000,
+    "crossed_this_run": [],
+    "ready_package_ids": [
+      "Q052-V187-TENTH-SIGN-PUBLIC-R1"
+    ],
+    "pending_milestones": [],
+    "next_threshold_pts": 20000,
+    "points_to_next_threshold": 518,
+    "milestone_ledger_ref": "Q052_INGESTION_OG_SAMLET_JOURNAL_V188.md",
+    "package_file_refs": [
+      {
+        "path": "Q052_SOME_V187.zip",
+        "size_bytes": 10315,
+        "sha256": "6048a859ad8925fd2d0b166b5747cfc750814d9ca9c541d3064c1e0fe0a9fec2"
+      }
+    ],
+    "package_creation_status": "NOT_DUE",
+    "external_publication_status": "NOT_VERIFIED",
+    "scientific_route_changed_by_points": false
+  },
+  "publication_learning": {
+    "module_id": "bubbleverse.some_journal_learning",
+    "module_version": "1.1",
+    "scientific_milestone_ids": [],
+    "point_milestone_ids": [],
+    "prior_milestone": "Q052-SCI-V187-TENTH-SIGN",
+    "prior_package": "Q052-V187-TENTH-SIGN-PUBLIC-R1",
+    "prior_package_ref": {
+      "path": "Q052_SOME_V187.zip",
+      "size_bytes": 10315,
+      "sha256": "6048a859ad8925fd2d0b166b5747cfc750814d9ca9c541d3064c1e0fe0a9fec2"
+    },
+    "prior_stage": "PREPARED_NOT_POSTED",
+    "prior_learning_sha256": "4f91098da60e407ab9fe7fb7c0d1530490ad31b8e6930ec5507d80c58e829ece",
+    "prior_learning_words": 145,
+    "full_prior_package_in_journal": true,
+    "some_engine_execution_status": "NOT_DUE",
+    "reason": "V188 optager samme videnskabelige resultat og samme afgrænsning som V187. Ingen ny milepæl eller pointtærskel.",
+    "publication_status": "NO_NEW_POST"
+  }
+}
