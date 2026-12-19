@@ -1,0 +1,276 @@
+{
+  "case_id": "LOCAL-Q052-NATIVE-REALIZATION-CERTIFICATION-V1",
+  "current_q": "Q052",
+  "target_q": "Q052",
+  "exact_question": "Under the pinned hillipop-ede_n3 source/configuration, the same fixed admitted common background and matched validated z=810 start state used by Q051, does the actual native CLASS/P6 low-z implementation produce q=xHeII=10^-6 versus q=0 electron-fraction and Thomson-optical-depth histories that are reproducible, trajectory-consistent with the literal source-real dynamics, and contained within Q051's uniform analytic bounds; and what are the realized sup|Delta x_e| and sup|Delta tau_T| with a validated numerical error certificate?",
+  "created_at_utc": "2026-12-19T17:31:57+00:00",
+  "case_lifecycle": "ACTIVE",
+  "scientific_state": "INCONCLUSIVE",
+  "technical_state": "PASS_CONDITIONAL_SCOPED",
+  "workflow_state": "READY_FOR_HANDOFF",
+  "disposition": "CONTINUE",
+  "completion_gate_satisfied": false,
+  "schema_id": "bubbleverse.result_ingestion_handoff",
+  "schema_version": "3.1.0",
+  "prompt_id": "BUBBLEVERSE.RESULT_INGESTION_ROUTING",
+  "prompt_version": "2.4.0",
+  "handoff_id": "Q052-V194-INGEST-5d7c9a5ac8e7656b97888291f5ee8f7067aac4e8e9852f952e3d4be76ba53e41",
+  "source_state_version": "V194",
+  "target_state_version": "V195",
+  "source_version": "V194",
+  "target_version": "V195",
+  "evidence_cutoff": "Q052 V193 plus V194 scoped intake",
+  "epistemic_status": "INCONCLUSIVE",
+  "ingestion_state": "INGESTED_ONCE",
+  "new_result_ids": [
+    "Q052-V194-INGEST-5d7c9a5ac8e7656b97888291f5ee8f7067aac4e8e9852f952e3d4be76ba53e41"
+  ],
+  "selected_next_engine_id": "BUBBLEVERSE.MATHEMATICS",
+  "next_engine_version": "2.4.0",
+  "engine_ref": {
+    "path": "Bubbleverse_Matematikmotor_2.4.0 (19).md",
+    "size_bytes": 88593,
+    "sha256": "d7ca683f5c87514655eb46c67a720b0029fcd078ef05ee4a389b1bfc5dfa704b"
+  },
+  "engine_registry_ref": "Q052_KONTROLGRUNDLAG_V194.zip → Bubbleverse_Matematikmotor_2.4.0 (19).md",
+  "execution_profile_ref": "Q052_EVIDENS_V194.json#/execution_profile",
+  "journal_ref": {
+    "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V194.md",
+    "size_bytes": 10361940,
+    "sha256": "a61b66dfba64ed1976e1deb7c40856166a71487fb045f2ce43d6e33b49523ec0"
+  },
+  "evidence_ref": {
+    "path": "Q052_EVIDENS_V194.json",
+    "size_bytes": 58948,
+    "sha256": "3a937ccba59632024c6c3055a1466549310b966d9568972485bd40c9d30a7272"
+  },
+  "report_ref": {
+    "path": "Q052_KORT_RESULTAT_V194.md",
+    "size_bytes": 7653,
+    "sha256": "caede52f6994b40643455e6ceb5f8d2b9e6711c22e0630fa83e66b38af07a2f8"
+  },
+  "replay_ref": {
+    "path": "Q052_KONTROLGRUNDLAG_V194.zip",
+    "size_bytes": 11094458,
+    "sha256": "d1c23da7367e614139ed3d7d14bf7eb285969f9830fa334ca139cce0a78c9626"
+  },
+  "source_register_ref": "Q052_EVIDENS_V194.json#/source_register",
+  "claim_evidence_map_ref": "Q052_EVIDENS_V194.json#/claim_evidence_map",
+  "result_provenance_ref": "Q052_EVIDENS_V194.json",
+  "anomaly_tension_registry_ref": "Q052_EVIDENS_V194.json#/anomalies",
+  "completed_task_ledger_ref": "Q052_EVIDENS_V194.json#/completed",
+  "route_history_ref": "Q052_EVIDENS_V194.json#/route_history",
+  "integrity_manifest_ref": "Q052_OUTPUT_MANIFEST_V194.json",
+  "closure_snapshot_ref": "NOT_CLOSED",
+  "what_changed": [
+    "V193 accepted at 4848 with 12 positive conditional prefix sums. Isolated interval 12 unresolved. Corrected derived milestone only."
+  ],
+  "frozen_configuration_refs": [
+    "5a131c91d657dd9a7c6364cc45b038710f8d0d97",
+    "2514e250d20c456530be63e790a079176293a87a82c927b1e748d1eec405da9b",
+    "Q050-COMMON-BACKGROUND-92de319899bf911563aff4d1"
+  ],
+  "open_material_uncertainties": [
+    "En fuld valideret bane, de realiserede kontinuerte maksima for |Δxₑ| og |Δτₜ| og sammenligningen med Q051 mangler. Ved z = 810 findes ingen direkte eksporteret optisk dybde."
+  ],
+  "missing_information": [
+    "Certified trajectory errors and suprema",
+    "No direct export at 810"
+  ],
+  "next_task": {
+    "task_id": "LOCAL-Q052-V195-THIRTEENTH-PREFIX-SOURCE-UPPER",
+    "objective": "Test summen efter 13 hele intervaller fra 4860 til 4847 med U₁₂ fra V194 fastholdt. Udled en valideret øvre grænse for kildebidraget i interval 13. Sammenhold den med den eksakte tærskel og oplys også det isolerede interval.",
+    "row": 4847,
+    "anchor": 4860,
+    "domain_z": [
+      "7065153856832799/8796093022208",
+      "7069529913111347/8796093022208"
+    ],
+    "D13": "34852545615/72057594037927936",
+    "inherited_upper_12": "3883166601759431282620226817444521929058741570830964665534493712338109832744040610631289880331619582129822237034789542935605631099937471838605559457547799298378561315039793869633503349835503877956255394155458211931188421186576000965078051355254239584805719258440853766868479077117227890995659541127921109177927276534596212829999496019374451063861971032178305434031300482657095481315874541762340388342487845409504399215220970844899603906224328327521187498669237983629966552514335607708172463575587308567857377679517826762111817/8672088889156659609868147694188959958872167362662737453644823854628300548632594869571369259160570575912004987030887382956028170936355715743456014381764356365936943735719802239694104625481448860998998899566121853336629538177705375199514162482365266645167160785560135879560075580805784957044831054042194965379083673791188857595245747645039973269103041721266425800844734634749912787470082773428022464287537747700507221793905733449649626062920392658532941122179830680664297954682548748413888854690214901396275200000000000000000000000000",
+    "entry_deficit": "753310753199158728888743007418270675478338330449851884894630531141729/13155382554396430446224927311647707558492137089899155666026388500000000000000",
+    "entry_h_lower": "930058409/250000000000",
+    "required_reduction_strictly_greater_than": "22338838318205888258213129009421989794750820096071048846067855241103931701861976857876066382915511830503656910772130648054514737547560862583209692826197716595052171453297309894158049385162637236807292175575922656355466284019513795551045008760554919475780337745620336884101428361545724484918400421482013187117118455983306114665740622344682338884430463680468221698829187564572830726178197873935569945749940618121367530157183267669170173187128228757543800741347684589224613980174250469796224223003073969457377679517826762111817/8672088889156659609868147694188959958872167362662737453644823854628300548632594869571369259160570575912004987030887382956028170936355715743456014381764356365936943735719802239694104625481448860998998899566121853336629538177705375199514162482365266645167160785560135879560075580805784957044831054042194965379083673791188857595245747645039973269103041721266425800844734634749912787470082773428022464287537747700507221793905733449649626062920392658532941122179830680664297954682548748413888854690214901396275200000000000000000000000000",
+    "initial_cap_13": "4030161063560450871247710807227068152195516560308894292788150530436611185272928839069888358916645307188650640298726300936873341700665768007059664131/104748499452676539840422070298483172870932545473378073263465323779076281484949585756264642954428933028828373892081922272294952209468332577706512882860032000",
+    "upper_13_must_be_strictly_below": "311316680982136031340681341988008752206662835594909720763869496049189041940547160029524265792888904294175879417103320757498051404027269663033808588182625840518309510844168966168700360206357869340318426282543655314270733901624549283274846033615617647212094619075859786759191723555888848293291201561241130817635802847999227223578233243825785823589595722514947213569181894539262897943104328211136450894189507038806625850368061135295131583817798946975155091813732111443102971728722478015798068773987859432142622320482173237888183/8672088889156659609868147694188959958872167362662737453644823854628300548632594869571369259160570575912004987030887382956028170936355715743456014381764356365936943735719802239694104625481448860998998899566121853336629538177705375199514162482365266645167160785560135879560075580805784957044831054042194965379083673791188857595245747645039973269103041721266425800844734634749912787470082773428022464287537747700507221793905733449649626062920392658532941122179830680664297954682548748413888854690214901396275200000000000000000000000000",
+    "inputs": [
+      "Q052_INGESTION_OG_SAMLET_JOURNAL_V194.md",
+      "Q052_EVIDENS_V194.json",
+      "Q052_KONTROLGRUNDLAG_V194.zip → Q052_V193_KOMPLET.zip → Q052_REPRODUKTION_V193.zip → data/",
+      "Q052_PRAEFIKSCERTIFIKAT_V193.json"
+    ],
+    "fixed": [
+      "hillipop-ede_n3",
+      "B★",
+      "L−R",
+      "q=10⁻⁶ versus 0",
+      "z=810 matched state",
+      "export anchor 4860",
+      "first cap from V186 and twelfth cap from V191",
+      "keep U12 and all 12 prior positive bounds"
+    ],
+    "allowed": "Kontrollér V62 post 11 i begge arme samt sammenføjning fra række 4848. Brug V191-udgangen ved 4848. Række 4846 må kun bruges til tidsgrænsen. Kontrollér enheder, nabotider, kontakt og integral med eksakte eller udadrettede grænser og en særskilt sumkontrol.",
+    "success": "Dokumentér fortegn for summen eller giv et valideret interval med præcist restgab og den begrænsende ulighed. Adskil bidraget i interval 13.",
+    "failure": "Stop ved første ugyldige forudsætning og identificér konsekvensen. Lighed med tærsklen afgør ikke positivitet.",
+    "stop": "Kun ét nyt slutpunkt. Ingen ny simulering, ændring af U₁₂, ny Q eller næste motor. W51-M1 holdes adskilt.",
+    "fingerprint_sha256": "aceb826cf74878a621f039a6ade758a8a3a2f8b2368dbb18dc685039ead45d07"
+  },
+  "success_condition": "Dokumentér fortegn for summen eller giv et valideret interval med præcist restgab og den begrænsende ulighed. Adskil bidraget i interval 13.",
+  "failure_or_falsification_condition": "Stop ved første ugyldige forudsætning og identificér konsekvensen. Lighed med tærsklen afgør ikke positivitet.",
+  "stop_condition": "Kun ét nyt slutpunkt. Ingen ny simulering, ændring af U₁₂, ny Q eller næste motor. W51-M1 holdes adskilt.",
+  "completion_gate_reason": "En fuld valideret bane, de realiserede kontinuerte maksima for |Δxₑ| og |Δτₜ| og sammenligningen med Q051 mangler. Ved z = 810 findes ingen direkte eksporteret optisk dybde.",
+  "handoff_completeness": "COMPLETE_FOR_SCOPED_TASK",
+  "writeback_status": "USER_UPLOAD_PENDING",
+  "delivery_status": "PREPARED_NOT_DISPATCHED",
+  "operator_gate": "No automatic dispatch, posting or repository update",
+  "output_file_refs": [
+    {
+      "path": "Q052_KORT_RESULTAT_V194.md",
+      "size_bytes": 7653,
+      "sha256": "caede52f6994b40643455e6ceb5f8d2b9e6711c22e0630fa83e66b38af07a2f8"
+    },
+    {
+      "path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V194.md",
+      "size_bytes": 10361940,
+      "sha256": "a61b66dfba64ed1976e1deb7c40856166a71487fb045f2ce43d6e33b49523ec0"
+    },
+    {
+      "path": "Q052_EVIDENS_V194.json",
+      "size_bytes": 58948,
+      "sha256": "3a937ccba59632024c6c3055a1466549310b966d9568972485bd40c9d30a7272"
+    },
+    {
+      "path": "Q052_KONTROLGRUNDLAG_V194.zip",
+      "size_bytes": 11094458,
+      "sha256": "d1c23da7367e614139ed3d7d14bf7eb285969f9830fa334ca139cce0a78c9626"
+    }
+  ],
+  "output_manifest_ref": "Q052_OUTPUT_MANIFEST_V194.json",
+  "repository_memory": {
+    "repository_url": "https://github.com/Morfindien/Bubbleverse",
+    "repository_segment_id": "Morfindien/Bubbleverse",
+    "branch": "main",
+    "base_commit_sha": "389c597fe5d6368426994f738406b3dd24e61a98",
+    "source_freshness": "PINNED_GITHUB_READ_PLUS_LOCAL_ARCHIVE",
+    "base_scope": "Matched V193 task and report, V192 task. V193 manifest verified locally. V194 paths checked as listed.",
+    "journal_path": "Q052_INGESTION_OG_SAMLET_JOURNAL_V194.md",
+    "current_state_path": "NOT_VERIFIED",
+    "index_refs": [
+      "Q052_OUTPUT_MANIFEST_V194.json"
+    ],
+    "cross_reference_refs": [
+      "Q052_MATEMATIKOPGAVE_V194.json",
+      "Q052_EVIDENS_V194.json"
+    ],
+    "memory_update_ref": "Q052_OUTPUT_MANIFEST_V194.json#/repository_memory",
+    "target_paths_status": "PROPOSED_NEW_VERSIONED_ROOT_FILES",
+    "sync_status": "USER_UPLOAD_PENDING",
+    "commit_sha": null,
+    "pull_request_url": null,
+    "upload_instructions_ref": "Q052_OUTPUT_MANIFEST_V194.json#/apply",
+    "live_reads": {
+      "head": "389c597fe5d6368426994f738406b3dd24e61a98",
+      "Q052_RESULTATINDTAG_OPGAVE_V193.json": "7e9db7c91f41361427e83bb18d9a636aac7850cf",
+      "Q052_KORT_RESULTAT_V193.md": "5b4d4ce64efa287070f9c4279dcf1c9e11b3d5f8",
+      "Q052_OUTPUT_MANIFEST_V193.json": "HTTP 404",
+      "Q052_OUTPUT_MANIFEST_V194.json": "HTTP 404",
+      "Q052_MATEMATIKOPGAVE_V194.json": "HTTP 404",
+      "CURRENT_STATE.json": "HTTP 404",
+      "Q052_MATEMATIKOPGAVE_V192.json": "9de369ee6da4121cf3dda133478281b5322d3e3c"
+    }
+  },
+  "question_activity_points": {
+    "policy_id": "bubbleverse.question_activity_some_milestones",
+    "policy_version": "2.0.0",
+    "ledger_id": "Q052",
+    "parent_ledger_version": "V193",
+    "ledger_version": "V194",
+    "ledger_ref": "Q052_INGESTION_OG_SAMLET_JOURNAL_V194.md",
+    "activation_or_migration_ref": "V193 point_event",
+    "run_id": "LOCAL-Q052-V194-INGEST-TWELVE-POSITIVE",
+    "activity_event_id": "Q052-ACTIVITY-V194-TWELVE-POSITIVE-INTAKE",
+    "previous_event": "Q052-ACTIVITY-V193-TWELVE-POSITIVE",
+    "parent_total_pts": 19700,
+    "estimated_run_points": "NO_PRE_ESTIMATE",
+    "assessed_run_points": 50,
+    "assessment_breakdown": {
+      "input_history_and_identity": 7,
+      "neighbors_units_and_rate_bounds": 20,
+      "contact_and_integral_audit": 19,
+      "replay_and_scope": 4
+    },
+    "assessment_basis": "Skøn for én ny kontrol af V193. Ingen point for arkivering, gammel beregning eller formidling.",
+    "assessment_confidence": "Heuristic, no calibrated resource metric",
+    "inherited_event_ids": [
+      "Q052-ACTIVITY-V193-TWELVE-POSITIVE"
+    ],
+    "newly_applied_event_ids": [
+      "Q052-ACTIVITY-V194-TWELVE-POSITIVE-INTAKE"
+    ],
+    "total_pts": 19750,
+    "status": "APPLIED_ONCE",
+    "cycle_progress": 750,
+    "crossed_this_run": [],
+    "next_threshold_pts": 20000,
+    "points_to_next_threshold": 250
+  },
+  "some_milestones": {
+    "interval_pts": 1000,
+    "highest_threshold_reached_pts": 19000,
+    "crossed_this_run": [],
+    "ready_package_ids": [
+      "Q052-V193-TWELVE-POSITIVE-PUBLIC-R1"
+    ],
+    "pending_milestones": [],
+    "next_threshold_pts": 20000,
+    "points_to_next_threshold": 250,
+    "milestone_ledger_ref": "Q052_INGESTION_OG_SAMLET_JOURNAL_V194.md",
+    "package_file_refs": [
+      {
+        "path": "Q052_SOME_V193.zip",
+        "size_bytes": 10921,
+        "sha256": "c3bca844eeefc9d3f0a2cbcc960bee32fa89f20fe2c82df6636cb4ac0baaf3dd"
+      }
+    ],
+    "package_creation_status": "NOT_DUE",
+    "external_publication_status": "NOT_VERIFIED",
+    "scientific_route_changed_by_points": false,
+    "correction": {
+      "derived_field": "highest_threshold_reached_pts",
+      "source": "Q052_MATEMATIKOPGAVE_V192.json#/some_milestones",
+      "previous_value": 19200,
+      "correct_value": 19000,
+      "threshold_step": 1000,
+      "change_to_score": 0,
+      "history_rewritten": false
+    }
+  },
+  "publication_learning": {
+    "module_id": "bubbleverse.some_journal_learning",
+    "module_version": "1.1",
+    "scientific_milestone_ids": [],
+    "point_milestone_ids": [],
+    "prior_milestone": "Q052-SCI-V193-TWELVE-POSITIVE",
+    "prior_package": "Q052-V193-TWELVE-POSITIVE-PUBLIC-R1",
+    "prior_package_ref": {
+      "path": "Q052_SOME_V193.zip",
+      "size_bytes": 10921,
+      "sha256": "c3bca844eeefc9d3f0a2cbcc960bee32fa89f20fe2c82df6636cb4ac0baaf3dd"
+    },
+    "prior_stage": "PREPARED_NOT_POSTED",
+    "prior_learning_sha256": "404f4ecfc75f6d18082a3fc7663caa687f801fc526e12d71dc478ec6d1abc82f",
+    "prior_learning_words": 149,
+    "full_prior_package_in_journal": true,
+    "some_engine_execution_status": "NOT_DUE",
+    "reason": "V194 optager samme videnskabelige resultat og samme afgrænsning som V193. Ingen ny milepæl eller pointtærskel.",
+    "publication_status": "NO_NEW_POST"
+  },
+  "continue_same_q": true,
+  "scope": "V193 intake. 4860 to 4848, positive cumulative lower bound.",
+  "next_engine_role": "Test one new endpoint at 4847 with inherited U12 fixed.",
+  "anti_loop": "No further change of the first 12 bounds. New endpoint only.",
+  "fidelity": "Directed rounding or exact fractions with explicit positivity and joins.",
+  "historical_sources": "V193 archive, V192 journal prefix, included certificate and reproduction/data.",
+  "publication_trigger": "NONE_SAME_MILESTONE",
+  "activity_state": "VERIFIED_LEDGER_HEURISTIC_SCORE"
+}
